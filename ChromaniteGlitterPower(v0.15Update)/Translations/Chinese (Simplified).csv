@@ -1,0 +1,10 @@
+﻿Key,Translation,Version,Comment (context for translators)
+objects.devices.glitterpanel,闪光面板 ({0}kW),,
+objects.devices.glitterpanel.desc,在清洁状态下持续产生 {0}kW 电力。会逐渐积累灰尘颗粒，并随时间推移而降低效率。可由无人机进行清洁。,,
+objects.devices.glitterpanelarray,闪光面板阵列 ({0}kW),,
+objects.devices.glitterpanelarray.desc,在清洁状态下持续产生 {0}kW 电力。会逐渐积累灰尘颗粒，并随时间推移而降低效率。可由无人机进行清洁。,,
+objects.devices.glitterpanelarray2,闪光面板阵列 ({0}kW),,
+objects.devices.glitterpanelarray2.desc,在清洁状态下持续产生 {0}kW 电力。会逐渐积累灰尘颗粒，并随时间推移而降低效率。可由无人机进行清洁。,,
+research.chromaticenergy,彩光能量,,
+research.advancedchromaticenergy,高级彩光能量,,
+research.apexchromaticenergy,顶级彩光能量,,

@@ -1,0 +1,13 @@
+﻿Key,Translation,Version,Comment (context for translators)
+AutoFactory.NanoFabricator,纳米制造器,,
+AutoFactory.NanoFabricator.desc,"一种通用生产设施，可重现符合条件的高级制作配方，包括由制造机制造的生物。需要纳米机器人作为燃料，并使用普通原料，另加 10% 的能源消耗。无法生产克隆舱产物、矿石、植物、食材、食物、数据体、板材或相位物质。",,
+AutoFactory.NanoFabrication,纳米制造,,
+AutoFactory.NanoFabrication.desc,解锁针对非原材料工业产品的通用纳米级制造。,,
+AutoFactory.NanoFoundry,纳米铸造厂,,
+AutoFactory.NanoFoundry.desc,"一座自动化纳米级铸造厂，可重现熔炉的完整配方池。需要纳米机器人作为燃料，并使用普通原料，另加 10% 的能源消耗。",,
+AutoFactory.NanoSmelting,纳米冶炼,,
+AutoFactory.NanoSmelting.desc,解锁基于熔炉生产的自动化纳米级冶炼。,,
+AutoFactory.NanoCloningPod,纳米克隆舱,,
+AutoFactory.NanoCloningPod.desc,"一座自动化纳米级克隆设施，可重现克隆舱的完整配方池。它可通过核心原生的克隆生命周期培育生物产物和生物体。需要纳米机器人作为燃料，并使用普通原料，另加 10% 的能源消耗。",,
+AutoFactory.NanoCloning,纳米克隆,,
+AutoFactory.NanoCloning.desc,解锁基于克隆舱生产的自动化纳米级克隆。,,
