@@ -1,6 +1,6 @@
 {
     "SlotTypeId" : "Brain",
-    "Compatibility" : "TargetSpecies",
+    "Compatibility" : "Biological",
     "TargetSpecies" : [ "Androids" ],
     "PartFlags" : [ "HoldsMind", "SupportsMindTransfer", "SupportsMLBooth" ],
 	"AddsAbilities" : [
