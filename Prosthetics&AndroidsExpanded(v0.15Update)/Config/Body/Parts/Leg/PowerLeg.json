@@ -5,6 +5,7 @@
     "ResistanceBase" : 16.0,
     "AddsAbilities" : [
         "Move",
+        "Fly"
     ],
     "ProvidesStats" : [
         {
