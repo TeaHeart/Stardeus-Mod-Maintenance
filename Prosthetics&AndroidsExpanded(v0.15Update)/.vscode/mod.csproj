@@ -41,6 +41,14 @@
       <HintPath>$(StardeusManagedPath)\KLUnityUtils.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="netstandard">
+      <HintPath>$(StardeusManagedPath)\netstandard.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(StardeusManagedPath)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="0Harmony">
       <HintPath>$(StardeusManagedPath)\0Harmony.dll</HintPath>
       <Private>False</Private>
