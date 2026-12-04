@@ -13,6 +13,7 @@
 		"UseShower"
     ],
     "AddsNeeds" : [
+        "Health",
         "Hunger",
         "Toilet",
         "Maintenance",
