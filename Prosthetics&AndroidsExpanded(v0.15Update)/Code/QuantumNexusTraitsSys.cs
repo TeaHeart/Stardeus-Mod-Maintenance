@@ -236,6 +236,12 @@ namespace ProstheticsAndroidsExpanded.Systems
                 experience = Experience.BlankFor(data.Mind);
                 data.Mind.Experience = experience;
             }
+            else if (experience.Owner == null)
+            {
+                // Core's GenBabyMind leaves the experience unbound. Once we add
+                // a role, Core needs that owner link during reactivation.
+                experience.SetOwner(data.Mind);
+            }
             if (experience.Roles == null)
             {
                 experience.Roles =
